@@ -2,7 +2,7 @@
 
 ## 项目架构图
 
-![流程图](D:\BaiduNetdiskDownload\资料\阶段10-11 大模型基础+EduRAG智慧回答项目\预习资料-RAG项目\EduRAG\流程图.png)
+![流程图](.\流程图.png)
 
 RAG模块讲解（MySQL暂无）
 
